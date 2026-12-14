@@ -1,0 +1,593 @@
+; Created by Sobtop (http://sobereva.com/soft/sobtop) Version 1.0(dev3.1) on 2025-08-18
+
+[ atomtypes ]
+; name   at.num      mass       charge   ptype     sigma (nm)    epsilon (kJ/mol)
+c2           6    12.010736    0.000000    A      3.399670E-01    3.598240E-01
+c3           6    12.010736    0.000000    A      3.399670E-01    4.577296E-01
+c            6    12.010736    0.000000    A      3.399670E-01    3.598240E-01
+os           8    15.999405    0.000000    A      3.000012E-01    7.112800E-01
+o            8    15.999405    0.000000    A      2.959922E-01    8.786400E-01
+ha           1     1.007941    0.000000    A      2.599642E-01    6.276000E-02
+hc           1     1.007941    0.000000    A      2.649533E-01    6.568880E-02
+h1           1     1.007941    0.000000    A      2.471353E-01    6.568880E-02
+
+[ moleculetype ]
+; name          nrexcl
+HSS       3
+
+[ atoms ]
+;  Index   type   residue  resname   atom        cgnr     charge       mass
+     1     c2         1      HSS     C             1   -0.10398109   12.010736
+     2     c2         1      HSS     C             2   -0.30821721   12.010736
+     3     c3         1      HSS     C             3   -0.24466633   12.010736
+     4     c3         1      HSS     C             4    0.47235052   12.010736
+     5     c3         1      HSS     C             5   -0.42572045   12.010736
+     6     c3         1      HSS     C             6   -0.34905605   12.010736
+     7     c3         1      HSS     C             7    0.14880129   12.010736
+     8     c3         1      HSS     C             8   -0.36091689   12.010736
+     9     c3         1      HSS     C             9    0.76667232   12.010736
+    10     c3         1      HSS     C            10   -0.56608577   12.010736
+    11     c3         1      HSS     C            11   -0.45951946   12.010736
+    12     c3         1      HSS     C            12    0.22771857   12.010736
+    13     c2         1      HSS     C            13    0.42918840   12.010736
+    14     c2         1      HSS     C            14   -0.66831629   12.010736
+    15     c3         1      HSS     C            15   -0.36722173   12.010736
+    16     c          1      HSS     C            16    0.89231931   12.010736
+    17     c3         1      HSS     C            17    0.89915554   12.010736
+    18     c3         1      HSS     C            18   -0.66633598   12.010736
+    19     c3         1      HSS     C            19   -0.49626323   12.010736
+    20     c3         1      HSS     C            20   -0.46536979   12.010736
+    21     os         1      HSS     O            21   -0.56128523   15.999405
+    22     o          1      HSS     O            22   -0.66652448   15.999405
+    23     os         1      HSS     O            23   -0.51424824   15.999405
+    24     ha         1      HSS     H            24    0.15251946    1.007941
+    25     ha         1      HSS     H            25    0.15053732    1.007941
+    26     hc         1      HSS     H            26    0.08569590    1.007941
+    27     hc         1      HSS     H            27    0.08569590    1.007941
+    28     hc         1      HSS     H            28   -0.04691168    1.007941
+    29     hc         1      HSS     H            29    0.09050238    1.007941
+    30     hc         1      HSS     H            30    0.09050238    1.007941
+    31     hc         1      HSS     H            31    0.09050238    1.007941
+    32     hc         1      HSS     H            32    0.08616371    1.007941
+    33     hc         1      HSS     H            33    0.08616371    1.007941
+    34     hc         1      HSS     H            34   -0.00847322    1.007941
+    35     hc         1      HSS     H            35   -0.00847322    1.007941
+    36     hc         1      HSS     H            36    0.08080065    1.007941
+    37     hc         1      HSS     H            37    0.08080065    1.007941
+    38     hc         1      HSS     H            38    0.13463868    1.007941
+    39     hc         1      HSS     H            39    0.13463868    1.007941
+    40     hc         1      HSS     H            40    0.13463868    1.007941
+    41     hc         1      HSS     H            41    0.10300275    1.007941
+    42     hc         1      HSS     H            42    0.10300275    1.007941
+    43     hc         1      HSS     H            43    0.10300275    1.007941
+    44     h1         1      HSS     H            44    0.00056272    1.007941
+    45     h1         1      HSS     H            45    0.00056272    1.007941
+    46     h1         1      HSS     H            46    0.00056272    1.007941
+    47     ha         1      HSS     H            47    0.20595151    1.007941
+    48     hc         1      HSS     H            48    0.10854211    1.007941
+    49     hc         1      HSS     H            49    0.10854211    1.007941
+    50     hc         1      HSS     H            50    0.10854211    1.007941
+    51     hc         1      HSS     H            51    0.15561989    1.007941
+    52     hc         1      HSS     H            52    0.15561989    1.007941
+    53     hc         1      HSS     H            53    0.15561989    1.007941
+    54     hc         1      HSS     H            54    0.11355143    1.007941
+    55     hc         1      HSS     H            55    0.11355143    1.007941
+    56     hc         1      HSS     H            56    0.11355143    1.007941
+    57     hc         1      HSS     H            57    0.10593056    1.007941
+    58     hc         1      HSS     H            58    0.10593056    1.007941
+    59     hc         1      HSS     H            59    0.10593056    1.007941
+ 
+[ bonds ]
+; atom_i  atom_j  functype      r0 (nm)    k (kJ/mol/nm^2)
+    1       2         1        0.133430     4.764739E+05     ; C-C, prebuilt c2-c2
+    1       3         1        0.150950     2.734662E+05     ; C-C, prebuilt c2-c3
+    1      24         1        0.108790     2.871061E+05     ; C-H, prebuilt c2-ha
+    2      13         1        0.133430     4.764739E+05     ; C-C, prebuilt c2-c2
+    2      25         1        0.108790     2.871061E+05     ; C-H, prebuilt c2-ha
+    3       4         1        0.153750     2.517931E+05     ; C-C, prebuilt c3-c3
+    3      26         1        0.109690     2.766461E+05     ; C-H, prebuilt c3-hc
+    3      27         1        0.109690     2.766461E+05     ; C-H, prebuilt c3-hc
+    4       5         1        0.153750     2.517931E+05     ; C-C, prebuilt c3-c3
+    4       6         1        0.153750     2.517931E+05     ; C-C, prebuilt c3-c3
+    4      28         1        0.109690     2.766461E+05     ; C-H, prebuilt c3-hc
+    5      29         1        0.109690     2.766461E+05     ; C-H, prebuilt c3-hc
+    5      30         1        0.109690     2.766461E+05     ; C-H, prebuilt c3-hc
+    5      31         1        0.109690     2.766461E+05     ; C-H, prebuilt c3-hc
+    6       7         1        0.153750     2.517931E+05     ; C-C, prebuilt c3-c3
+    6      32         1        0.109690     2.766461E+05     ; C-H, prebuilt c3-hc
+    6      33         1        0.109690     2.766461E+05     ; C-H, prebuilt c3-hc
+    7       8         1        0.153750     2.517931E+05     ; C-C, prebuilt c3-c3
+    7      34         1        0.109690     2.766461E+05     ; C-H, prebuilt c3-hc
+    7      35         1        0.109690     2.766461E+05     ; C-H, prebuilt c3-hc
+    8       9         1        0.153750     2.517931E+05     ; C-C, prebuilt c3-c3
+    8      36         1        0.109690     2.766461E+05     ; C-H, prebuilt c3-hc
+    8      37         1        0.109690     2.766461E+05     ; C-H, prebuilt c3-hc
+    9      10         1        0.153750     2.517931E+05     ; C-C, prebuilt c3-c3
+    9      11         1        0.153750     2.517931E+05     ; C-C, prebuilt c3-c3
+    9      21         1        0.143160     2.582365E+05     ; C-O, prebuilt c3-os
+   10      38         1        0.109690     2.766461E+05     ; C-H, prebuilt c3-hc
+   10      39         1        0.109690     2.766461E+05     ; C-H, prebuilt c3-hc
+   10      40         1        0.109690     2.766461E+05     ; C-H, prebuilt c3-hc
+   11      41         1        0.109690     2.766461E+05     ; C-H, prebuilt c3-hc
+   11      42         1        0.109690     2.766461E+05     ; C-H, prebuilt c3-hc
+   11      43         1        0.109690     2.766461E+05     ; C-H, prebuilt c3-hc
+   12      21         1        0.143160     2.582365E+05     ; C-O, prebuilt c3-os
+   12      44         1        0.109690     2.766461E+05     ; C-H, prebuilt c3-h1
+   12      45         1        0.109690     2.766461E+05     ; C-H, prebuilt c3-h1
+   12      46         1        0.109690     2.766461E+05     ; C-H, prebuilt c3-h1
+   13      14         1        0.133430     4.764739E+05     ; C-C, prebuilt c2-c2
+   13      15         1        0.150950     2.734662E+05     ; C-C, prebuilt c2-c3
+   14      16         1        0.140600     3.764763E+05     ; C-C, prebuilt c-c2
+   14      47         1        0.108790     2.871061E+05     ; C-H, prebuilt c2-ha
+   15      48         1        0.109690     2.766461E+05     ; C-H, prebuilt c3-hc
+   15      49         1        0.109690     2.766461E+05     ; C-H, prebuilt c3-hc
+   15      50         1        0.109690     2.766461E+05     ; C-H, prebuilt c3-hc
+   16      22         1        0.121830     5.336274E+05     ; C-O, prebuilt c-o
+   16      23         1        0.135840     3.270214E+05     ; C-O, prebuilt c-os
+   17      18         1        0.153750     2.517931E+05     ; C-C, prebuilt c3-c3
+   17      19         1        0.153750     2.517931E+05     ; C-C, prebuilt c3-c3
+   17      20         1        0.153750     2.517931E+05     ; C-C, prebuilt c3-c3
+   17      23         1        0.143160     2.582365E+05     ; C-O, prebuilt c3-os
+   18      51         1        0.109690     2.766461E+05     ; C-H, prebuilt c3-hc
+   18      52         1        0.109690     2.766461E+05     ; C-H, prebuilt c3-hc
+   18      53         1        0.109690     2.766461E+05     ; C-H, prebuilt c3-hc
+   19      54         1        0.109690     2.766461E+05     ; C-H, prebuilt c3-hc
+   19      55         1        0.109690     2.766461E+05     ; C-H, prebuilt c3-hc
+   19      56         1        0.109690     2.766461E+05     ; C-H, prebuilt c3-hc
+   20      57         1        0.109690     2.766461E+05     ; C-H, prebuilt c3-hc
+   20      58         1        0.109690     2.766461E+05     ; C-H, prebuilt c3-hc
+   20      59         1        0.109690     2.766461E+05     ; C-H, prebuilt c3-hc
+ 
+[ angles ]
+; atom_i  atom_j  atom_k  functype    a0 (Deg.)  k (kJ/mol/rad^2)
+    2       1       3         1       123.630      5.363888E+02     ; C-C-C, prebuilt c2-c2-c3
+    2       1      24         1       120.430      4.175632E+02     ; C-C-H, prebuilt c2-c2-ha
+    3       1      24         1       115.680      3.840912E+02     ; C-C-H, prebuilt c3-c2-ha
+    1       2      13         1       121.810      5.799024E+02     ; C-C-C, prebuilt c2-c2-c2
+    1       2      25         1       120.430      4.175632E+02     ; C-C-H, prebuilt c2-c2-ha
+   13       2      25         1       120.430      4.175632E+02     ; C-C-H, prebuilt c2-c2-ha
+    1       3       4         1       111.560      5.305312E+02     ; C-C-C, prebuilt c2-c3-c3
+    1       3      26         1       110.360      3.932960E+02     ; C-C-H, prebuilt c2-c3-hc
+    1       3      27         1       110.360      3.932960E+02     ; C-C-H, prebuilt c2-c3-hc
+    4       3      26         1       109.800      3.874384E+02     ; C-C-H, prebuilt c3-c3-hc
+    4       3      27         1       109.800      3.874384E+02     ; C-C-H, prebuilt c3-c3-hc
+   26       3      27         1       107.580      3.296992E+02     ; H-C-H, prebuilt hc-c3-hc
+    3       4       5         1       111.510      5.263472E+02     ; C-C-C, prebuilt c3-c3-c3
+    3       4       6         1       111.510      5.263472E+02     ; C-C-C, prebuilt c3-c3-c3
+    3       4      28         1       109.800      3.874384E+02     ; C-C-H, prebuilt c3-c3-hc
+    5       4       6         1       111.510      5.263472E+02     ; C-C-C, prebuilt c3-c3-c3
+    5       4      28         1       109.800      3.874384E+02     ; C-C-H, prebuilt c3-c3-hc
+    6       4      28         1       109.800      3.874384E+02     ; C-C-H, prebuilt c3-c3-hc
+    4       5      29         1       109.800      3.874384E+02     ; C-C-H, prebuilt c3-c3-hc
+    4       5      30         1       109.800      3.874384E+02     ; C-C-H, prebuilt c3-c3-hc
+    4       5      31         1       109.800      3.874384E+02     ; C-C-H, prebuilt c3-c3-hc
+   29       5      30         1       107.580      3.296992E+02     ; H-C-H, prebuilt hc-c3-hc
+   29       5      31         1       107.580      3.296992E+02     ; H-C-H, prebuilt hc-c3-hc
+   30       5      31         1       107.580      3.296992E+02     ; H-C-H, prebuilt hc-c3-hc
+    4       6       7         1       111.510      5.263472E+02     ; C-C-C, prebuilt c3-c3-c3
+    4       6      32         1       109.800      3.874384E+02     ; C-C-H, prebuilt c3-c3-hc
+    4       6      33         1       109.800      3.874384E+02     ; C-C-H, prebuilt c3-c3-hc
+    7       6      32         1       109.800      3.874384E+02     ; C-C-H, prebuilt c3-c3-hc
+    7       6      33         1       109.800      3.874384E+02     ; C-C-H, prebuilt c3-c3-hc
+   32       6      33         1       107.580      3.296992E+02     ; H-C-H, prebuilt hc-c3-hc
+    6       7       8         1       111.510      5.263472E+02     ; C-C-C, prebuilt c3-c3-c3
+    6       7      34         1       109.800      3.874384E+02     ; C-C-H, prebuilt c3-c3-hc
+    6       7      35         1       109.800      3.874384E+02     ; C-C-H, prebuilt c3-c3-hc
+    8       7      34         1       109.800      3.874384E+02     ; C-C-H, prebuilt c3-c3-hc
+    8       7      35         1       109.800      3.874384E+02     ; C-C-H, prebuilt c3-c3-hc
+   34       7      35         1       107.580      3.296992E+02     ; H-C-H, prebuilt hc-c3-hc
+    7       8       9         1       111.510      5.263472E+02     ; C-C-C, prebuilt c3-c3-c3
+    7       8      36         1       109.800      3.874384E+02     ; C-C-H, prebuilt c3-c3-hc
+    7       8      37         1       109.800      3.874384E+02     ; C-C-H, prebuilt c3-c3-hc
+    9       8      36         1       109.800      3.874384E+02     ; C-C-H, prebuilt c3-c3-hc
+    9       8      37         1       109.800      3.874384E+02     ; C-C-H, prebuilt c3-c3-hc
+   36       8      37         1       107.580      3.296992E+02     ; H-C-H, prebuilt hc-c3-hc
+    8       9      10         1       111.510      5.263472E+02     ; C-C-C, prebuilt c3-c3-c3
+    8       9      11         1       111.510      5.263472E+02     ; C-C-C, prebuilt c3-c3-c3
+    8       9      21         1       107.970      5.690240E+02     ; C-C-O, prebuilt c3-c3-os
+   10       9      11         1       111.510      5.263472E+02     ; C-C-C, prebuilt c3-c3-c3
+   10       9      21         1       107.970      5.690240E+02     ; C-C-O, prebuilt c3-c3-os
+   11       9      21         1       107.970      5.690240E+02     ; C-C-O, prebuilt c3-c3-os
+    9      10      38         1       109.800      3.874384E+02     ; C-C-H, prebuilt c3-c3-hc
+    9      10      39         1       109.800      3.874384E+02     ; C-C-H, prebuilt c3-c3-hc
+    9      10      40         1       109.800      3.874384E+02     ; C-C-H, prebuilt c3-c3-hc
+   38      10      39         1       107.580      3.296992E+02     ; H-C-H, prebuilt hc-c3-hc
+   38      10      40         1       107.580      3.296992E+02     ; H-C-H, prebuilt hc-c3-hc
+   39      10      40         1       107.580      3.296992E+02     ; H-C-H, prebuilt hc-c3-hc
+    9      11      41         1       109.800      3.874384E+02     ; C-C-H, prebuilt c3-c3-hc
+    9      11      42         1       109.800      3.874384E+02     ; C-C-H, prebuilt c3-c3-hc
+    9      11      43         1       109.800      3.874384E+02     ; C-C-H, prebuilt c3-c3-hc
+   41      11      42         1       107.580      3.296992E+02     ; H-C-H, prebuilt hc-c3-hc
+   41      11      43         1       107.580      3.296992E+02     ; H-C-H, prebuilt hc-c3-hc
+   42      11      43         1       107.580      3.296992E+02     ; H-C-H, prebuilt hc-c3-hc
+   21      12      44         1       109.780      4.250944E+02     ; O-C-H, prebuilt h1-c3-os
+   21      12      45         1       109.780      4.250944E+02     ; O-C-H, prebuilt h1-c3-os
+   21      12      46         1       109.780      4.250944E+02     ; O-C-H, prebuilt h1-c3-os
+   44      12      45         1       108.460      3.280256E+02     ; H-C-H, prebuilt h1-c3-h1
+   44      12      46         1       108.460      3.280256E+02     ; H-C-H, prebuilt h1-c3-h1
+   45      12      46         1       108.460      3.280256E+02     ; H-C-H, prebuilt h1-c3-h1
+    2      13      14         1       121.810      5.799024E+02     ; C-C-C, prebuilt c2-c2-c2
+    2      13      15         1       123.630      5.363888E+02     ; C-C-C, prebuilt c2-c2-c3
+   14      13      15         1       123.630      5.363888E+02     ; C-C-C, prebuilt c2-c2-c3
+   13      14      16         1       120.700      5.665136E+02     ; C-C-C, prebuilt c-c2-c2
+   13      14      47         1       120.430      4.175632E+02     ; C-C-H, prebuilt c2-c2-ha
+   16      14      47         1       121.330      3.991536E+02     ; C-C-H, prebuilt c-c2-ha
+   13      15      48         1       110.360      3.932960E+02     ; C-C-H, prebuilt c2-c3-hc
+   13      15      49         1       110.360      3.932960E+02     ; C-C-H, prebuilt c2-c3-hc
+   13      15      50         1       110.360      3.932960E+02     ; C-C-H, prebuilt c2-c3-hc
+   48      15      49         1       107.580      3.296992E+02     ; H-C-H, prebuilt hc-c3-hc
+   48      15      50         1       107.580      3.296992E+02     ; H-C-H, prebuilt hc-c3-hc
+   49      15      50         1       107.580      3.296992E+02     ; H-C-H, prebuilt hc-c3-hc
+   14      16      22         1       119.120      6.083536E+02     ; C-C-O, prebuilt c2-c-o
+   14      16      23         1       117.018      5.000000E+02     ; C-C-O (c2-c-os) missing and simply guessed
+   22      16      23         1       123.250      6.301104E+02     ; O-C-O, prebuilt o-c-os
+   18      17      19         1       111.510      5.263472E+02     ; C-C-C, prebuilt c3-c3-c3
+   18      17      20         1       111.510      5.263472E+02     ; C-C-C, prebuilt c3-c3-c3
+   18      17      23         1       107.970      5.690240E+02     ; C-C-O, prebuilt c3-c3-os
+   19      17      20         1       111.510      5.263472E+02     ; C-C-C, prebuilt c3-c3-c3
+   19      17      23         1       107.970      5.690240E+02     ; C-C-O, prebuilt c3-c3-os
+   20      17      23         1       107.970      5.690240E+02     ; C-C-O, prebuilt c3-c3-os
+   17      18      51         1       109.800      3.874384E+02     ; C-C-H, prebuilt c3-c3-hc
+   17      18      52         1       109.800      3.874384E+02     ; C-C-H, prebuilt c3-c3-hc
+   17      18      53         1       109.800      3.874384E+02     ; C-C-H, prebuilt c3-c3-hc
+   51      18      52         1       107.580      3.296992E+02     ; H-C-H, prebuilt hc-c3-hc
+   51      18      53         1       107.580      3.296992E+02     ; H-C-H, prebuilt hc-c3-hc
+   52      18      53         1       107.580      3.296992E+02     ; H-C-H, prebuilt hc-c3-hc
+   17      19      54         1       109.800      3.874384E+02     ; C-C-H, prebuilt c3-c3-hc
+   17      19      55         1       109.800      3.874384E+02     ; C-C-H, prebuilt c3-c3-hc
+   17      19      56         1       109.800      3.874384E+02     ; C-C-H, prebuilt c3-c3-hc
+   54      19      55         1       107.580      3.296992E+02     ; H-C-H, prebuilt hc-c3-hc
+   54      19      56         1       107.580      3.296992E+02     ; H-C-H, prebuilt hc-c3-hc
+   55      19      56         1       107.580      3.296992E+02     ; H-C-H, prebuilt hc-c3-hc
+   17      20      57         1       109.800      3.874384E+02     ; C-C-H, prebuilt c3-c3-hc
+   17      20      58         1       109.800      3.874384E+02     ; C-C-H, prebuilt c3-c3-hc
+   17      20      59         1       109.800      3.874384E+02     ; C-C-H, prebuilt c3-c3-hc
+   57      20      58         1       107.580      3.296992E+02     ; H-C-H, prebuilt hc-c3-hc
+   57      20      59         1       107.580      3.296992E+02     ; H-C-H, prebuilt hc-c3-hc
+   58      20      59         1       107.580      3.296992E+02     ; H-C-H, prebuilt hc-c3-hc
+    9      21      12         1       112.480      5.246736E+02     ; C-O-C, prebuilt c3-os-c3
+   16      23      17         1       115.980      5.296944E+02     ; C-O-C, prebuilt c-os-c3
+ 
+[ dihedrals ] ; propers
+; atom_i  atom_j  atom_k  atom_l  functype   d0 (Deg.)   k (kJ/mol/rad^2)    ; Case of functype=2
+; atom_i  atom_j  atom_k  atom_l  functype  phase (Deg.)  kd (kJ/mol) pn     ; Case of functype=9
+    1       2      13      14         9       180.000      27.82360    2     ; C-C-C-C, prebuilt X-c2-c2-X
+    1       2      13      15         9       180.000      27.82360    2     ; C-C-C-C, prebuilt X-c2-c2-X
+    1       3       4       5         9         0.000       0.65084    3     ; C-C-C-C, prebuilt X-c3-c3-X
+    1       3       4       6         9         0.000       0.65084    3     ; C-C-C-C, prebuilt X-c3-c3-X
+    1       3       4      28         9         0.000       0.65084    3     ; C-C-C-H, prebuilt X-c3-c3-X
+    2       1       3       4         9         0.000       0.00000    2     ; C-C-C-C, prebuilt X-c2-c3-X
+    2       1       3      26         9       180.000       1.58992    3     ; C-C-C-H, prebuilt hc-c3-c2-c2
+    2       1       3      26         9         0.000       0.00000    2     ; C-C-C-H, prebuilt hc-c3-c2-c2
+    2       1       3      26         9         0.000       4.81160    1     ; C-C-C-H, prebuilt hc-c3-c2-c2
+    2       1       3      27         9       180.000       1.58992    3     ; C-C-C-H, prebuilt hc-c3-c2-c2
+    2       1       3      27         9         0.000       0.00000    2     ; C-C-C-H, prebuilt hc-c3-c2-c2
+    2       1       3      27         9         0.000       4.81160    1     ; C-C-C-H, prebuilt hc-c3-c2-c2
+    2      13      14      16         9       180.000      27.82360    2     ; C-C-C-C, prebuilt X-c2-c2-X
+    2      13      14      47         9       180.000      27.82360    2     ; C-C-C-H, prebuilt X-c2-c2-X
+    2      13      15      48         9       180.000       1.58992    3     ; C-C-C-H, prebuilt hc-c3-c2-c2
+    2      13      15      48         9         0.000       0.00000    2     ; C-C-C-H, prebuilt hc-c3-c2-c2
+    2      13      15      48         9         0.000       4.81160    1     ; C-C-C-H, prebuilt hc-c3-c2-c2
+    2      13      15      49         9       180.000       1.58992    3     ; C-C-C-H, prebuilt hc-c3-c2-c2
+    2      13      15      49         9         0.000       0.00000    2     ; C-C-C-H, prebuilt hc-c3-c2-c2
+    2      13      15      49         9         0.000       4.81160    1     ; C-C-C-H, prebuilt hc-c3-c2-c2
+    2      13      15      50         9       180.000       1.58992    3     ; C-C-C-H, prebuilt hc-c3-c2-c2
+    2      13      15      50         9         0.000       0.00000    2     ; C-C-C-H, prebuilt hc-c3-c2-c2
+    2      13      15      50         9         0.000       4.81160    1     ; C-C-C-H, prebuilt hc-c3-c2-c2
+    3       1       2      13         9       180.000      27.82360    2     ; C-C-C-C, prebuilt X-c2-c2-X
+    3       1       2      25         9       180.000      27.82360    2     ; C-C-C-H, prebuilt X-c2-c2-X
+    3       4       5      29         9         0.000       0.66944    3     ; C-C-C-H, prebuilt hc-c3-c3-c3
+    3       4       5      30         9         0.000       0.66944    3     ; C-C-C-H, prebuilt hc-c3-c3-c3
+    3       4       5      31         9         0.000       0.66944    3     ; C-C-C-H, prebuilt hc-c3-c3-c3
+    3       4       6       7         9         0.000       0.75312    3     ; C-C-C-C, prebuilt c3-c3-c3-c3
+    3       4       6       7         9       180.000       1.04600    2     ; C-C-C-C, prebuilt c3-c3-c3-c3
+    3       4       6       7         9       180.000       0.83680    1     ; C-C-C-C, prebuilt c3-c3-c3-c3
+    3       4       6      32         9         0.000       0.66944    3     ; C-C-C-H, prebuilt hc-c3-c3-c3
+    3       4       6      33         9         0.000       0.66944    3     ; C-C-C-H, prebuilt hc-c3-c3-c3
+    4       3       1      24         9         0.000       0.00000    2     ; C-C-C-H, prebuilt X-c2-c3-X
+    4       6       7       8         9         0.000       0.75312    3     ; C-C-C-C, prebuilt c3-c3-c3-c3
+    4       6       7       8         9       180.000       1.04600    2     ; C-C-C-C, prebuilt c3-c3-c3-c3
+    4       6       7       8         9       180.000       0.83680    1     ; C-C-C-C, prebuilt c3-c3-c3-c3
+    4       6       7      34         9         0.000       0.66944    3     ; C-C-C-H, prebuilt hc-c3-c3-c3
+    4       6       7      35         9         0.000       0.66944    3     ; C-C-C-H, prebuilt hc-c3-c3-c3
+    5       4       3      26         9         0.000       0.66944    3     ; C-C-C-H, prebuilt hc-c3-c3-c3
+    5       4       3      27         9         0.000       0.66944    3     ; C-C-C-H, prebuilt hc-c3-c3-c3
+    5       4       6       7         9         0.000       0.75312    3     ; C-C-C-C, prebuilt c3-c3-c3-c3
+    5       4       6       7         9       180.000       1.04600    2     ; C-C-C-C, prebuilt c3-c3-c3-c3
+    5       4       6       7         9       180.000       0.83680    1     ; C-C-C-C, prebuilt c3-c3-c3-c3
+    5       4       6      32         9         0.000       0.66944    3     ; C-C-C-H, prebuilt hc-c3-c3-c3
+    5       4       6      33         9         0.000       0.66944    3     ; C-C-C-H, prebuilt hc-c3-c3-c3
+    6       4       3      26         9         0.000       0.66944    3     ; C-C-C-H, prebuilt hc-c3-c3-c3
+    6       4       3      27         9         0.000       0.66944    3     ; C-C-C-H, prebuilt hc-c3-c3-c3
+    6       4       5      29         9         0.000       0.66944    3     ; C-C-C-H, prebuilt hc-c3-c3-c3
+    6       4       5      30         9         0.000       0.66944    3     ; C-C-C-H, prebuilt hc-c3-c3-c3
+    6       4       5      31         9         0.000       0.66944    3     ; C-C-C-H, prebuilt hc-c3-c3-c3
+    6       7       8       9         9         0.000       0.75312    3     ; C-C-C-C, prebuilt c3-c3-c3-c3
+    6       7       8       9         9       180.000       1.04600    2     ; C-C-C-C, prebuilt c3-c3-c3-c3
+    6       7       8       9         9       180.000       0.83680    1     ; C-C-C-C, prebuilt c3-c3-c3-c3
+    6       7       8      36         9         0.000       0.66944    3     ; C-C-C-H, prebuilt hc-c3-c3-c3
+    6       7       8      37         9         0.000       0.66944    3     ; C-C-C-H, prebuilt hc-c3-c3-c3
+    7       6       4      28         9         0.000       0.66944    3     ; C-C-C-H, prebuilt hc-c3-c3-c3
+    7       8       9      10         9         0.000       0.75312    3     ; C-C-C-C, prebuilt c3-c3-c3-c3
+    7       8       9      10         9       180.000       1.04600    2     ; C-C-C-C, prebuilt c3-c3-c3-c3
+    7       8       9      10         9       180.000       0.83680    1     ; C-C-C-C, prebuilt c3-c3-c3-c3
+    7       8       9      11         9         0.000       0.75312    3     ; C-C-C-C, prebuilt c3-c3-c3-c3
+    7       8       9      11         9       180.000       1.04600    2     ; C-C-C-C, prebuilt c3-c3-c3-c3
+    7       8       9      11         9       180.000       0.83680    1     ; C-C-C-C, prebuilt c3-c3-c3-c3
+    7       8       9      21         9         0.000       0.65084    3     ; C-C-C-O, prebuilt X-c3-c3-X
+    8       7       6      32         9         0.000       0.66944    3     ; C-C-C-H, prebuilt hc-c3-c3-c3
+    8       7       6      33         9         0.000       0.66944    3     ; C-C-C-H, prebuilt hc-c3-c3-c3
+    8       9      10      38         9         0.000       0.66944    3     ; C-C-C-H, prebuilt hc-c3-c3-c3
+    8       9      10      39         9         0.000       0.66944    3     ; C-C-C-H, prebuilt hc-c3-c3-c3
+    8       9      10      40         9         0.000       0.66944    3     ; C-C-C-H, prebuilt hc-c3-c3-c3
+    8       9      11      41         9         0.000       0.66944    3     ; C-C-C-H, prebuilt hc-c3-c3-c3
+    8       9      11      42         9         0.000       0.66944    3     ; C-C-C-H, prebuilt hc-c3-c3-c3
+    8       9      11      43         9         0.000       0.66944    3     ; C-C-C-H, prebuilt hc-c3-c3-c3
+    8       9      21      12         9         0.000       1.60247    3     ; C-C-O-C, prebuilt c3-c3-os-c3
+    8       9      21      12         9       180.000       0.41840    2     ; C-C-O-C, prebuilt c3-c3-os-c3
+    9       8       7      34         9         0.000       0.66944    3     ; C-C-C-H, prebuilt hc-c3-c3-c3
+    9       8       7      35         9         0.000       0.66944    3     ; C-C-C-H, prebuilt hc-c3-c3-c3
+    9      21      12      44         9         0.000       1.60387    3     ; C-O-C-H, prebuilt X-c3-os-X
+    9      21      12      45         9         0.000       1.60387    3     ; C-O-C-H, prebuilt X-c3-os-X
+    9      21      12      46         9         0.000       1.60387    3     ; C-O-C-H, prebuilt X-c3-os-X
+   10       9       8      36         9         0.000       0.66944    3     ; C-C-C-H, prebuilt hc-c3-c3-c3
+   10       9       8      37         9         0.000       0.66944    3     ; C-C-C-H, prebuilt hc-c3-c3-c3
+   10       9      11      41         9         0.000       0.66944    3     ; C-C-C-H, prebuilt hc-c3-c3-c3
+   10       9      11      42         9         0.000       0.66944    3     ; C-C-C-H, prebuilt hc-c3-c3-c3
+   10       9      11      43         9         0.000       0.66944    3     ; C-C-C-H, prebuilt hc-c3-c3-c3
+   10       9      21      12         9         0.000       1.60247    3     ; C-C-O-C, prebuilt c3-c3-os-c3
+   10       9      21      12         9       180.000       0.41840    2     ; C-C-O-C, prebuilt c3-c3-os-c3
+   11       9       8      36         9         0.000       0.66944    3     ; C-C-C-H, prebuilt hc-c3-c3-c3
+   11       9       8      37         9         0.000       0.66944    3     ; C-C-C-H, prebuilt hc-c3-c3-c3
+   11       9      10      38         9         0.000       0.66944    3     ; C-C-C-H, prebuilt hc-c3-c3-c3
+   11       9      10      39         9         0.000       0.66944    3     ; C-C-C-H, prebuilt hc-c3-c3-c3
+   11       9      10      40         9         0.000       0.66944    3     ; C-C-C-H, prebuilt hc-c3-c3-c3
+   11       9      21      12         9         0.000       1.60247    3     ; C-C-O-C, prebuilt c3-c3-os-c3
+   11       9      21      12         9       180.000       0.41840    2     ; C-C-O-C, prebuilt c3-c3-os-c3
+   13       2       1      24         9       180.000      27.82360    2     ; C-C-C-H, prebuilt X-c2-c2-X
+   13      14      16      22         9       180.000       9.10020    2     ; C-C-C-O, prebuilt c2-c2-c-o
+   13      14      16      22         9         0.000       1.25520    3     ; C-C-C-O, prebuilt c2-c2-c-o
+   13      14      16      23         9       180.000       9.10020    2     ; C-C-C-O, prebuilt X-c-c2-X
+   14      13       2      25         9       180.000      27.82360    2     ; C-C-C-H, prebuilt X-c2-c2-X
+   14      13      15      48         9       180.000       1.58992    3     ; C-C-C-H, prebuilt hc-c3-c2-c2
+   14      13      15      48         9         0.000       0.00000    2     ; C-C-C-H, prebuilt hc-c3-c2-c2
+   14      13      15      48         9         0.000       4.81160    1     ; C-C-C-H, prebuilt hc-c3-c2-c2
+   14      13      15      49         9       180.000       1.58992    3     ; C-C-C-H, prebuilt hc-c3-c2-c2
+   14      13      15      49         9         0.000       0.00000    2     ; C-C-C-H, prebuilt hc-c3-c2-c2
+   14      13      15      49         9         0.000       4.81160    1     ; C-C-C-H, prebuilt hc-c3-c2-c2
+   14      13      15      50         9       180.000       1.58992    3     ; C-C-C-H, prebuilt hc-c3-c2-c2
+   14      13      15      50         9         0.000       0.00000    2     ; C-C-C-H, prebuilt hc-c3-c2-c2
+   14      13      15      50         9         0.000       4.81160    1     ; C-C-C-H, prebuilt hc-c3-c2-c2
+   14      16      23      17         9       180.000      11.29680    2     ; C-C-O-C, prebuilt X-c-os-X
+   15      13       2      25         9       180.000      27.82360    2     ; C-C-C-H, prebuilt X-c2-c2-X
+   15      13      14      16         9       180.000      27.82360    2     ; C-C-C-C, prebuilt X-c2-c2-X
+   15      13      14      47         9       180.000      27.82360    2     ; C-C-C-H, prebuilt X-c2-c2-X
+   16      23      17      18         9         0.000       1.60247    3     ; C-O-C-C, prebuilt c3-c3-os-c
+   16      23      17      18         9       180.000       3.34720    1     ; C-O-C-C, prebuilt c3-c3-os-c
+   16      23      17      19         9         0.000       1.60247    3     ; C-O-C-C, prebuilt c3-c3-os-c
+   16      23      17      19         9       180.000       3.34720    1     ; C-O-C-C, prebuilt c3-c3-os-c
+   16      23      17      20         9         0.000       1.60247    3     ; C-O-C-C, prebuilt c3-c3-os-c
+   16      23      17      20         9       180.000       3.34720    1     ; C-O-C-C, prebuilt c3-c3-os-c
+   17      23      16      22         9       180.000      11.29680    2     ; C-O-C-O, prebuilt o-c-os-c3
+   17      23      16      22         9       180.000       5.85760    1     ; C-O-C-O, prebuilt o-c-os-c3
+   18      17      19      54         9         0.000       0.66944    3     ; C-C-C-H, prebuilt hc-c3-c3-c3
+   18      17      19      55         9         0.000       0.66944    3     ; C-C-C-H, prebuilt hc-c3-c3-c3
+   18      17      19      56         9         0.000       0.66944    3     ; C-C-C-H, prebuilt hc-c3-c3-c3
+   18      17      20      57         9         0.000       0.66944    3     ; C-C-C-H, prebuilt hc-c3-c3-c3
+   18      17      20      58         9         0.000       0.66944    3     ; C-C-C-H, prebuilt hc-c3-c3-c3
+   18      17      20      59         9         0.000       0.66944    3     ; C-C-C-H, prebuilt hc-c3-c3-c3
+   19      17      18      51         9         0.000       0.66944    3     ; C-C-C-H, prebuilt hc-c3-c3-c3
+   19      17      18      52         9         0.000       0.66944    3     ; C-C-C-H, prebuilt hc-c3-c3-c3
+   19      17      18      53         9         0.000       0.66944    3     ; C-C-C-H, prebuilt hc-c3-c3-c3
+   19      17      20      57         9         0.000       0.66944    3     ; C-C-C-H, prebuilt hc-c3-c3-c3
+   19      17      20      58         9         0.000       0.66944    3     ; C-C-C-H, prebuilt hc-c3-c3-c3
+   19      17      20      59         9         0.000       0.66944    3     ; C-C-C-H, prebuilt hc-c3-c3-c3
+   20      17      18      51         9         0.000       0.66944    3     ; C-C-C-H, prebuilt hc-c3-c3-c3
+   20      17      18      52         9         0.000       0.66944    3     ; C-C-C-H, prebuilt hc-c3-c3-c3
+   20      17      18      53         9         0.000       0.66944    3     ; C-C-C-H, prebuilt hc-c3-c3-c3
+   20      17      19      54         9         0.000       0.66944    3     ; C-C-C-H, prebuilt hc-c3-c3-c3
+   20      17      19      55         9         0.000       0.66944    3     ; C-C-C-H, prebuilt hc-c3-c3-c3
+   20      17      19      56         9         0.000       0.66944    3     ; C-C-C-H, prebuilt hc-c3-c3-c3
+   21       9       8      36         9         0.000       0.00000    3     ; O-C-C-H, prebuilt hc-c3-c3-os
+   21       9       8      36         9         0.000       1.04600    1     ; O-C-C-H, prebuilt hc-c3-c3-os
+   21       9       8      37         9         0.000       0.00000    3     ; O-C-C-H, prebuilt hc-c3-c3-os
+   21       9       8      37         9         0.000       1.04600    1     ; O-C-C-H, prebuilt hc-c3-c3-os
+   21       9      10      38         9         0.000       0.00000    3     ; O-C-C-H, prebuilt hc-c3-c3-os
+   21       9      10      38         9         0.000       1.04600    1     ; O-C-C-H, prebuilt hc-c3-c3-os
+   21       9      10      39         9         0.000       0.00000    3     ; O-C-C-H, prebuilt hc-c3-c3-os
+   21       9      10      39         9         0.000       1.04600    1     ; O-C-C-H, prebuilt hc-c3-c3-os
+   21       9      10      40         9         0.000       0.00000    3     ; O-C-C-H, prebuilt hc-c3-c3-os
+   21       9      10      40         9         0.000       1.04600    1     ; O-C-C-H, prebuilt hc-c3-c3-os
+   21       9      11      41         9         0.000       0.00000    3     ; O-C-C-H, prebuilt hc-c3-c3-os
+   21       9      11      41         9         0.000       1.04600    1     ; O-C-C-H, prebuilt hc-c3-c3-os
+   21       9      11      42         9         0.000       0.00000    3     ; O-C-C-H, prebuilt hc-c3-c3-os
+   21       9      11      42         9         0.000       1.04600    1     ; O-C-C-H, prebuilt hc-c3-c3-os
+   21       9      11      43         9         0.000       0.00000    3     ; O-C-C-H, prebuilt hc-c3-c3-os
+   21       9      11      43         9         0.000       1.04600    1     ; O-C-C-H, prebuilt hc-c3-c3-os
+   22      16      14      47         9       180.000       9.10020    2     ; O-C-C-H, prebuilt X-c-c2-X
+   23      16      14      47         9       180.000       9.10020    2     ; O-C-C-H, prebuilt X-c-c2-X
+   23      17      18      51         9         0.000       0.00000    3     ; O-C-C-H, prebuilt hc-c3-c3-os
+   23      17      18      51         9         0.000       1.04600    1     ; O-C-C-H, prebuilt hc-c3-c3-os
+   23      17      18      52         9         0.000       0.00000    3     ; O-C-C-H, prebuilt hc-c3-c3-os
+   23      17      18      52         9         0.000       1.04600    1     ; O-C-C-H, prebuilt hc-c3-c3-os
+   23      17      18      53         9         0.000       0.00000    3     ; O-C-C-H, prebuilt hc-c3-c3-os
+   23      17      18      53         9         0.000       1.04600    1     ; O-C-C-H, prebuilt hc-c3-c3-os
+   23      17      19      54         9         0.000       0.00000    3     ; O-C-C-H, prebuilt hc-c3-c3-os
+   23      17      19      54         9         0.000       1.04600    1     ; O-C-C-H, prebuilt hc-c3-c3-os
+   23      17      19      55         9         0.000       0.00000    3     ; O-C-C-H, prebuilt hc-c3-c3-os
+   23      17      19      55         9         0.000       1.04600    1     ; O-C-C-H, prebuilt hc-c3-c3-os
+   23      17      19      56         9         0.000       0.00000    3     ; O-C-C-H, prebuilt hc-c3-c3-os
+   23      17      19      56         9         0.000       1.04600    1     ; O-C-C-H, prebuilt hc-c3-c3-os
+   23      17      20      57         9         0.000       0.00000    3     ; O-C-C-H, prebuilt hc-c3-c3-os
+   23      17      20      57         9         0.000       1.04600    1     ; O-C-C-H, prebuilt hc-c3-c3-os
+   23      17      20      58         9         0.000       0.00000    3     ; O-C-C-H, prebuilt hc-c3-c3-os
+   23      17      20      58         9         0.000       1.04600    1     ; O-C-C-H, prebuilt hc-c3-c3-os
+   23      17      20      59         9         0.000       0.00000    3     ; O-C-C-H, prebuilt hc-c3-c3-os
+   23      17      20      59         9         0.000       1.04600    1     ; O-C-C-H, prebuilt hc-c3-c3-os
+   24       1       2      25         9       180.000      27.82360    2     ; H-C-C-H, prebuilt X-c2-c2-X
+   24       1       3      26         9         0.000       0.00000    2     ; H-C-C-H, prebuilt X-c2-c3-X
+   24       1       3      27         9         0.000       0.00000    2     ; H-C-C-H, prebuilt X-c2-c3-X
+   26       3       4      28         9         0.000       0.62760    3     ; H-C-C-H, prebuilt hc-c3-c3-hc
+   27       3       4      28         9         0.000       0.62760    3     ; H-C-C-H, prebuilt hc-c3-c3-hc
+   28       4       5      29         9         0.000       0.62760    3     ; H-C-C-H, prebuilt hc-c3-c3-hc
+   28       4       5      30         9         0.000       0.62760    3     ; H-C-C-H, prebuilt hc-c3-c3-hc
+   28       4       5      31         9         0.000       0.62760    3     ; H-C-C-H, prebuilt hc-c3-c3-hc
+   28       4       6      32         9         0.000       0.62760    3     ; H-C-C-H, prebuilt hc-c3-c3-hc
+   28       4       6      33         9         0.000       0.62760    3     ; H-C-C-H, prebuilt hc-c3-c3-hc
+   32       6       7      34         9         0.000       0.62760    3     ; H-C-C-H, prebuilt hc-c3-c3-hc
+   32       6       7      35         9         0.000       0.62760    3     ; H-C-C-H, prebuilt hc-c3-c3-hc
+   33       6       7      34         9         0.000       0.62760    3     ; H-C-C-H, prebuilt hc-c3-c3-hc
+   33       6       7      35         9         0.000       0.62760    3     ; H-C-C-H, prebuilt hc-c3-c3-hc
+   34       7       8      36         9         0.000       0.62760    3     ; H-C-C-H, prebuilt hc-c3-c3-hc
+   34       7       8      37         9         0.000       0.62760    3     ; H-C-C-H, prebuilt hc-c3-c3-hc
+   35       7       8      36         9         0.000       0.62760    3     ; H-C-C-H, prebuilt hc-c3-c3-hc
+   35       7       8      37         9         0.000       0.62760    3     ; H-C-C-H, prebuilt hc-c3-c3-hc
+
+[ pairs ] ; Yielded based on rotatable dihedrals
+; atom_i  atom_j  functype
+    1      14         1     ; C-C-C-C
+    1      15         1     ; C-C-C-C
+    1       5         1     ; C-C-C-C
+    1       6         1     ; C-C-C-C
+    1      28         1     ; C-C-C-H
+    2       4         1     ; C-C-C-C
+    2      26         1     ; C-C-C-H
+    2      27         1     ; C-C-C-H
+    2      16         1     ; C-C-C-C
+    2      47         1     ; C-C-C-H
+    2      48         1     ; C-C-C-H
+    2      49         1     ; C-C-C-H
+    2      50         1     ; C-C-C-H
+    3      13         1     ; C-C-C-C
+    3      25         1     ; C-C-C-H
+    3      29         1     ; C-C-C-H
+    3      30         1     ; C-C-C-H
+    3      31         1     ; C-C-C-H
+    3       7         1     ; C-C-C-C
+    3      32         1     ; C-C-C-H
+    3      33         1     ; C-C-C-H
+    4      24         1     ; C-C-C-H
+    4       8         1     ; C-C-C-C
+    4      34         1     ; C-C-C-H
+    4      35         1     ; C-C-C-H
+    5      26         1     ; C-C-C-H
+    5      27         1     ; C-C-C-H
+    5       7         1     ; C-C-C-C
+    5      32         1     ; C-C-C-H
+    5      33         1     ; C-C-C-H
+    6      26         1     ; C-C-C-H
+    6      27         1     ; C-C-C-H
+    6      29         1     ; C-C-C-H
+    6      30         1     ; C-C-C-H
+    6      31         1     ; C-C-C-H
+    6       9         1     ; C-C-C-C
+    6      36         1     ; C-C-C-H
+    6      37         1     ; C-C-C-H
+    7      28         1     ; C-C-C-H
+    7      10         1     ; C-C-C-C
+    7      11         1     ; C-C-C-C
+    7      21         1     ; C-C-C-O
+    8      32         1     ; C-C-C-H
+    8      33         1     ; C-C-C-H
+    8      38         1     ; C-C-C-H
+    8      39         1     ; C-C-C-H
+    8      40         1     ; C-C-C-H
+    8      41         1     ; C-C-C-H
+    8      42         1     ; C-C-C-H
+    8      43         1     ; C-C-C-H
+    8      12         1     ; C-C-O-C
+    9      34         1     ; C-C-C-H
+    9      35         1     ; C-C-C-H
+    9      44         1     ; C-O-C-H
+    9      45         1     ; C-O-C-H
+    9      46         1     ; C-O-C-H
+   10      36         1     ; C-C-C-H
+   10      37         1     ; C-C-C-H
+   10      41         1     ; C-C-C-H
+   10      42         1     ; C-C-C-H
+   10      43         1     ; C-C-C-H
+   10      12         1     ; C-C-O-C
+   11      36         1     ; C-C-C-H
+   11      37         1     ; C-C-C-H
+   11      38         1     ; C-C-C-H
+   11      39         1     ; C-C-C-H
+   11      40         1     ; C-C-C-H
+   11      12         1     ; C-C-O-C
+   13      24         1     ; C-C-C-H
+   13      22         1     ; C-C-C-O
+   13      23         1     ; C-C-C-O
+   14      25         1     ; C-C-C-H
+   14      48         1     ; C-C-C-H
+   14      49         1     ; C-C-C-H
+   14      50         1     ; C-C-C-H
+   14      17         1     ; C-C-O-C
+   15      25         1     ; C-C-C-H
+   15      16         1     ; C-C-C-C
+   15      47         1     ; C-C-C-H
+   16      18         1     ; C-O-C-C
+   16      19         1     ; C-O-C-C
+   16      20         1     ; C-O-C-C
+   17      22         1     ; C-O-C-O
+   18      54         1     ; C-C-C-H
+   18      55         1     ; C-C-C-H
+   18      56         1     ; C-C-C-H
+   18      57         1     ; C-C-C-H
+   18      58         1     ; C-C-C-H
+   18      59         1     ; C-C-C-H
+   19      51         1     ; C-C-C-H
+   19      52         1     ; C-C-C-H
+   19      53         1     ; C-C-C-H
+   19      57         1     ; C-C-C-H
+   19      58         1     ; C-C-C-H
+   19      59         1     ; C-C-C-H
+   20      51         1     ; C-C-C-H
+   20      52         1     ; C-C-C-H
+   20      53         1     ; C-C-C-H
+   20      54         1     ; C-C-C-H
+   20      55         1     ; C-C-C-H
+   20      56         1     ; C-C-C-H
+   21      36         1     ; O-C-C-H
+   21      37         1     ; O-C-C-H
+   21      38         1     ; O-C-C-H
+   21      39         1     ; O-C-C-H
+   21      40         1     ; O-C-C-H
+   21      41         1     ; O-C-C-H
+   21      42         1     ; O-C-C-H
+   21      43         1     ; O-C-C-H
+   22      47         1     ; O-C-C-H
+   23      47         1     ; O-C-C-H
+   23      51         1     ; O-C-C-H
+   23      52         1     ; O-C-C-H
+   23      53         1     ; O-C-C-H
+   23      54         1     ; O-C-C-H
+   23      55         1     ; O-C-C-H
+   23      56         1     ; O-C-C-H
+   23      57         1     ; O-C-C-H
+   23      58         1     ; O-C-C-H
+   23      59         1     ; O-C-C-H
+   24      25         1     ; H-C-C-H
+   24      26         1     ; H-C-C-H
+   24      27         1     ; H-C-C-H
+   26      28         1     ; H-C-C-H
+   27      28         1     ; H-C-C-H
+   28      29         1     ; H-C-C-H
+   28      30         1     ; H-C-C-H
+   28      31         1     ; H-C-C-H
+   28      32         1     ; H-C-C-H
+   28      33         1     ; H-C-C-H
+   32      34         1     ; H-C-C-H
+   32      35         1     ; H-C-C-H
+   33      34         1     ; H-C-C-H
+   33      35         1     ; H-C-C-H
+   34      36         1     ; H-C-C-H
+   34      37         1     ; H-C-C-H
+   35      36         1     ; H-C-C-H
+   35      37         1     ; H-C-C-H
+ 
+[ dihedrals ] ; impropers
+; atom_i  atom_j  atom_k  atom_l  functype  phase (Deg.)  kd (kJ/mol)  pn
+    2       3       1      24         4       180.000       4.60240    2     ; C-C-C-H, guess (same as GAFF X -X -ca-ha)
+    1      13       2      25         4       180.000       4.60240    2     ; C-C-C-H, guess (same as GAFF X -X -ca-ha)
+    2      14      13      15         4       180.000       4.60240    2     ; C-C-C-C, guess (same as GAFF X -X -ca-ha)
+   13      16      14      47         4       180.000       4.60240    2     ; C-C-C-H, guess (same as GAFF X -X -ca-ha)
+   14      22      16      23         4       180.000      43.93200    2     ; C-O-C-O, prebuilt X-X-c-o
