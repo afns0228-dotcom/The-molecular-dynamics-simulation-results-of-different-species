@@ -1,0 +1,155 @@
+; Created by Sobtop (http://sobereva.com/soft/sobtop) Version 1.0(dev3.1) on 2025-07-07
+
+[ atomtypes ]
+; name   at.num      mass       charge   ptype     sigma (nm)    epsilon (kJ/mol)
+c1           6    12.010736    0.000000    A      3.399670E-01    8.786400E-01
+c2           6    12.010736    0.000000    A      3.399670E-01    3.598240E-01
+c3           6    12.010736    0.000000    A      3.399670E-01    4.577296E-01
+c            6    12.010736    0.000000    A      3.399670E-01    3.598240E-01
+os           8    15.999405    0.000000    A      3.000012E-01    7.112800E-01
+o            8    15.999405    0.000000    A      2.959922E-01    8.786400E-01
+
+[ moleculetype ]
+; name          nrexcl
+CSM       3
+
+[ atoms ]
+;  Index   type   residue  resname   atom        cgnr     charge       mass
+     1     c1         1      CSM     C             1    0.34287344   12.010736
+     2     c2         1      CSM     C             2    0.36763693   12.010736
+     3     c1         1      CSM     C             3   -0.52418594   12.010736
+     4     c1         1      CSM     C             4   -0.02168705   12.010736
+     5     c1         1      CSM     C             5   -0.23031710   12.010736
+     6     c1         1      CSM     C             6    0.26893770   12.010736
+     7     c3         1      CSM     C             7    0.29894936   12.010736
+     8     c1         1      CSM     C             8   -0.49686170   12.010736
+     9     c1         1      CSM     C             9    0.12829115   12.010736
+    10     c1         1      CSM     C            10   -0.02327392   12.010736
+    11     c1         1      CSM     C            11    0.04649885   12.010736
+    12     c1         1      CSM     C            12   -0.36090969   12.010736
+    13     c2         1      CSM     C            13    0.64051685   12.010736
+    14     c1         1      CSM     C            14   -0.58248629   12.010736
+    15     c1         1      CSM     C            15    0.26842410   12.010736
+    16     c          1      CSM     C            16    0.49232464   12.010736
+    17     c2         1      CSM     C            17    0.70422895   12.010736
+    18     c1         1      CSM     C            18   -0.26797919   12.010736
+    19     c1         1      CSM     C            19   -0.23873791   12.010736
+    20     os         1      CSM     O            20   -0.02497120   15.999405
+    21     o          1      CSM     O            21   -0.37134885   15.999405
+    22     os         1      CSM     O            22   -0.41592311   15.999405
+ 
+[ bonds ]
+; atom_i  atom_j  functype      r0 (nm)    k (kJ/mol/nm^2)
+    1       2         1        0.130700     5.230000E+05     ; C-C, prebuilt c1-c2
+    1      11         1        0.119830     7.729522E+05     ; C-C, prebuilt c1-c1
+    2       3         1        0.130700     5.230000E+05     ; C-C, prebuilt c1-c2
+    2       4         1        0.130700     5.230000E+05     ; C-C, prebuilt c1-c2
+    4       5         1        0.119830     7.729522E+05     ; C-C, prebuilt c1-c1
+    5       6         1        0.119830     7.729522E+05     ; C-C, prebuilt c1-c1
+    6       7         1        0.146710     3.109549E+05     ; C-C, prebuilt c1-c3
+    7       8         1        0.146710     3.109549E+05     ; C-C, prebuilt c1-c3
+    7       9         1        0.146710     3.109549E+05     ; C-C, prebuilt c1-c3
+    7      20         1        0.143160     2.582365E+05     ; C-O, prebuilt c3-os
+   10      20         1        0.131810     3.744680E+05     ; C-O, prebuilt c1-os
+   11      12         1        0.119830     7.729522E+05     ; C-C, prebuilt c1-c1
+   12      13         1        0.130700     5.230000E+05     ; C-C, prebuilt c1-c2
+   13      14         1        0.130700     5.230000E+05     ; C-C, prebuilt c1-c2
+   13      15         1        0.130700     5.230000E+05     ; C-C, prebuilt c1-c2
+   15      16         1        0.146000     3.178166E+05     ; C-C, prebuilt c-c1
+   16      21         1        0.121830     5.336274E+05     ; C-O, prebuilt c-o
+   16      22         1        0.135840     3.270214E+05     ; C-O, prebuilt c-os
+   17      18         1        0.130700     5.230000E+05     ; C-C, prebuilt c1-c2
+   17      19         1        0.130700     5.230000E+05     ; C-C, prebuilt c1-c2
+   17      22         1        0.135960     3.256826E+05     ; C-O, prebuilt c2-os
+ 
+[ angles ]
+; atom_i  atom_j  atom_k  functype    a0 (Deg.)  k (kJ/mol/rad^2)
+    2       1      11         1       180.000      5.062640E+02     ; C-C-C, prebuilt c1-c1-c2
+    1       2       3         1       116.770      6.050064E+02     ; C-C-C, prebuilt c1-c2-c1
+    1       2       4         1       116.770      6.050064E+02     ; C-C-C, prebuilt c1-c2-c1
+    3       2       4         1       116.770      6.050064E+02     ; C-C-C, prebuilt c1-c2-c1
+    2       4       5         1       180.000      5.062640E+02     ; C-C-C, prebuilt c1-c1-c2
+    4       5       6         1       180.000      5.313680E+02     ; C-C-C, prebuilt c1-c1-c1
+    5       6       7         1       178.510      4.702816E+02     ; C-C-C, prebuilt c1-c1-c3
+    6       7       8         1       110.110      5.547984E+02     ; C-C-C, prebuilt c1-c3-c1
+    6       7       9         1       110.110      5.547984E+02     ; C-C-C, prebuilt c1-c3-c1
+    6       7      20         1       109.000      5.815760E+02     ; C-C-O, prebuilt c1-c3-os
+    8       7       9         1       110.110      5.547984E+02     ; C-C-C, prebuilt c1-c3-c1
+    8       7      20         1       109.000      5.815760E+02     ; C-C-O, prebuilt c1-c3-os
+    9       7      20         1       109.000      5.815760E+02     ; C-C-O, prebuilt c1-c3-os
+    1      11      12         1       180.000      5.313680E+02     ; C-C-C, prebuilt c1-c1-c1
+   11      12      13         1       180.000      5.062640E+02     ; C-C-C, prebuilt c1-c1-c2
+   12      13      14         1       116.770      6.050064E+02     ; C-C-C, prebuilt c1-c2-c1
+   12      13      15         1       116.770      6.050064E+02     ; C-C-C, prebuilt c1-c2-c1
+   14      13      15         1       116.770      6.050064E+02     ; C-C-C, prebuilt c1-c2-c1
+   13      15      16         1       125.804      5.000000E+02     ; C-C-C (c2-c1-c) missing and simply guessed
+   15      16      21         1       122.340      5.840864E+02     ; C-C-O, prebuilt c1-c-o
+   15      16      22         1       113.314      5.000000E+02     ; C-C-O (c1-c-os) missing and simply guessed
+   21      16      22         1       123.250      6.301104E+02     ; O-C-O, prebuilt o-c-os
+   18      17      19         1       116.770      6.050064E+02     ; C-C-C, prebuilt c1-c2-c1
+   18      17      22         1       111.509      5.000000E+02     ; C-C-O (c1-c2-os) missing and simply guessed
+   19      17      22         1       112.087      5.000000E+02     ; C-C-O (c1-c2-os) missing and simply guessed
+    7      20      10         1       113.390      5.422464E+02     ; C-O-C, prebuilt c1-os-c3
+   16      22      17         1       118.220      5.388992E+02     ; C-O-C, prebuilt c-os-c2
+ 
+[ dihedrals ] ; propers
+; atom_i  atom_j  atom_k  atom_l  functype   d0 (Deg.)   k (kJ/mol/rad^2)    ; Case of functype=2
+; atom_i  atom_j  atom_k  atom_l  functype  phase (Deg.)  kd (kJ/mol) pn     ; Case of functype=9
+    1       2       4       5         9       180.000       0.00000    2     ; C-C-C-C, prebuilt X-c1-c2-X
+    1      11      12      13         9       180.000       0.00000    2     ; C-C-C-C, prebuilt X-c1-c1-X
+    2       1      11      12         9       180.000       0.00000    2     ; C-C-C-C, prebuilt X-c1-c1-X
+    2       4       5       6         9       180.000       0.00000    2     ; C-C-C-C, prebuilt X-c1-c1-X
+    3       2       1      11         9       180.000       0.00000    2     ; C-C-C-C, prebuilt X-c1-c2-X
+    3       2       4       5         9       180.000       0.00000    2     ; C-C-C-C, prebuilt X-c1-c2-X
+    4       2       1      11         9       180.000       0.00000    2     ; C-C-C-C, prebuilt X-c1-c2-X
+    4       5       6       7         9       180.000       0.00000    2     ; C-C-C-C, prebuilt X-c1-c1-X
+    5       6       7       8         9       180.000       0.00000    2     ; C-C-C-C, prebuilt X-c1-c3-X
+    5       6       7       9         9       180.000       0.00000    2     ; C-C-C-C, prebuilt X-c1-c3-X
+    5       6       7      20         9       180.000       0.00000    2     ; C-C-C-O, prebuilt X-c1-c3-X
+    6       7      20      10         9         0.000       1.60387    3     ; C-C-O-C, prebuilt X-c3-os-X
+    8       7      20      10         9         0.000       1.60387    3     ; C-C-O-C, prebuilt X-c3-os-X
+    9       7      20      10         9         0.000       1.60387    3     ; C-C-O-C, prebuilt X-c3-os-X
+   11      12      13      14         9       180.000       0.00000    2     ; C-C-C-C, prebuilt X-c1-c2-X
+   11      12      13      15         9       180.000       0.00000    2     ; C-C-C-C, prebuilt X-c1-c2-X
+   12      13      15      16         9       180.000       0.00000    2     ; C-C-C-C, prebuilt X-c1-c2-X
+   13      15      16      21         9       180.000       0.00000    2     ; C-C-C-O, prebuilt X-c-c1-X
+   13      15      16      22         9       180.000       0.00000    2     ; C-C-C-O, prebuilt X-c-c1-X
+   14      13      15      16         9       180.000       0.00000    2     ; C-C-C-C, prebuilt X-c1-c2-X
+   15      16      22      17         9       180.000      11.29680    2     ; C-C-O-C, prebuilt X-c-os-X
+   16      22      17      18         9       180.000       4.39320    2     ; C-O-C-C, prebuilt X-c2-os-X
+   16      22      17      19         9       180.000       4.39320    2     ; C-O-C-C, prebuilt X-c2-os-X
+   17      22      16      21         9       180.000      11.29680    2     ; C-O-C-O, prebuilt X-c-os-X
+
+[ pairs ] ; Yielded based on rotatable dihedrals
+; atom_i  atom_j  functype
+    1       5         1     ; C-C-C-C
+    1      13         1     ; C-C-C-C
+    2      12         1     ; C-C-C-C
+    2       6         1     ; C-C-C-C
+    3      11         1     ; C-C-C-C
+    3       5         1     ; C-C-C-C
+    4      11         1     ; C-C-C-C
+    4       7         1     ; C-C-C-C
+    5       8         1     ; C-C-C-C
+    5       9         1     ; C-C-C-C
+    5      20         1     ; C-C-C-O
+    6      10         1     ; C-C-O-C
+    8      10         1     ; C-C-O-C
+    9      10         1     ; C-C-O-C
+   11      14         1     ; C-C-C-C
+   11      15         1     ; C-C-C-C
+   12      16         1     ; C-C-C-C
+   13      21         1     ; C-C-C-O
+   13      22         1     ; C-C-C-O
+   14      16         1     ; C-C-C-C
+   15      17         1     ; C-C-O-C
+   16      18         1     ; C-O-C-C
+   16      19         1     ; C-O-C-C
+   17      21         1     ; C-O-C-O
+ 
+[ dihedrals ] ; impropers
+; atom_i  atom_j  atom_k  atom_l  functype  phase (Deg.)  kd (kJ/mol)  pn
+    1       3       2       4         4       180.000       4.60240    2     ; C-C-C-C, guess (same as GAFF X -X -ca-ha)
+   12      14      13      15         4       180.000       4.60240    2     ; C-C-C-C, guess (same as GAFF X -X -ca-ha)
+   15      21      16      22         4       180.000      43.93200    2     ; C-O-C-O, prebuilt X-X-c-o
+   18      19      17      22         4       180.000       4.60240    2     ; C-C-C-O, guess (same as GAFF X -X -ca-ha)
